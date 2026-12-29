@@ -1,0 +1,12 @@
+{
+  "name": "usage-brake",
+  "version": "0.1.0",
+  "description": "Working habits that help Claude use less of your plan: fewer subagents, smaller reads, less noise.",
+  "author": {
+    "name": "LeonTab-3",
+    "url": "https://github.com/LeonTab-3"
+  },
+  "repository": "https://github.com/LeonTab-3/usage-brake",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
+}
