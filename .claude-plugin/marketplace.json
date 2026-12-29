@@ -1,0 +1,14 @@
+{
+  "name": "usage-brake",
+  "owner": {
+    "name": "LeonTab-3"
+  },
+  "description": "Saves your Claude Code usage limit: caps subagents per prompt and blocks reading huge or generated files in full.",
+  "plugins": [
+    {
+      "name": "usage-brake",
+      "source": "./",
+      "description": "Saves your Claude Code usage limit: caps subagents per prompt and blocks reading huge or generated files in full."
+    }
+  ]
+}

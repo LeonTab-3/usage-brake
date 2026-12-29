@@ -1,0 +1,17 @@
+{
+  "name": "usage-brake",
+  "version": "0.1.0",
+  "description": "Saves your Claude Code usage limit: caps subagents per prompt and blocks reading huge or generated files in full.",
+  "author": {
+    "name": "LeonTab-3",
+    "url": "https://github.com/LeonTab-3"
+  },
+  "repository": "https://github.com/LeonTab-3/usage-brake",
+  "license": "MIT",
+  "keywords": [
+    "hooks",
+    "usage",
+    "tokens",
+    "cost"
+  ]
+}
